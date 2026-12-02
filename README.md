@@ -40,14 +40,6 @@ Figma para prototipação · Git e GitHub para versionamento · Maven para Java 
 
 Uso ferramentas de IA para estudar conceitos, revisar código e investigar erros durante o desenvolvimento.
 
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-USUARIO/">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="Visite meu perfil no LinkedIn">
-  </a>
-</p>
-
-## Vamos nos conectar!
-<p align="left">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:164CFA,50:7040FF,100:9726E8&amp;height=100&amp;section=footer" alt="">
 </p>
