@@ -40,12 +40,7 @@ Figma para prototipação · Git e GitHub para versionamento · Maven para Java 
 
 Uso ferramentas de IA para estudar conceitos, revisar código e investigar erros durante o desenvolvimento.
 
-## 🌱 O que estou aprendendo agora
+## 💬 Vamos nos conectar?
 
-<img height="48" src="https://skillicons.dev/icons?i=react,vue&amp;theme=dark" alt="React e Vue.js">
+[![Meu LinkedIn](https://img.shields.io/badge/Meu_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/SEU-USUARIO/)
 
-Estou praticando a criação de interfaces com componentes em **React.js** e dando os primeiros passos com **Vue.js**.
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:164CFA,50:7040FF,100:9726E8&amp;height=100&amp;section=footer" alt="">
-</p>
