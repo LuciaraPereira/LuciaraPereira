@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img width="440" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3000&amp;pause=1200&amp;color=8947F5&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=48&amp;lines=JavaScript%2C+React.js+e+Figma;Java%2C+Spring+Boot+e+APIs+REST;PHP%2C+PostgreSQL+e+Flutter" alt="JavaScript, React.js e Figma · Java, Spring Boot e APIs REST · PHP, PostgreSQL e Flutter">
+  <img width="440" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3000&amp;pause=1200&amp;color=8947F5&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=48&amp;lines=JavaScript%2C+React.js+e+Figma;Java%2C+Spring+Boot+e+APIs+REST;PHP%2C+PostgreSQL+e+MySQL" alt="JavaScript, React.js e Figma · Java, Spring Boot e APIs REST · PHP, PostgreSQL e MySQL">
 </p>
 
 ## 👋 Sobre mim
@@ -40,7 +40,13 @@ Figma para prototipação · Git e GitHub para versionamento · Maven para Java 
 
 Uso ferramentas de IA para estudar conceitos, revisar código e investigar erros durante o desenvolvimento.
 
-## 💬 Vamos nos conectar?
 
-[![Meu LinkedIn](https://img.shields.io/badge/Meu_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/SEU-USUARIO/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/SEU-USUARIO/">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="Visite meu perfil no LinkedIn">
+  </a>
+</p>
 
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:164CFA,50:7040FF,100:9726E8&amp;height=100&amp;section=footer" alt="">
+</p>
