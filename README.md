@@ -1,28 +1,38 @@
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
-
-<p align="left"> 
-  Olá! Meu nome é Luciara Pereira, sou estudante de Sistemas para Internet e tenho um curso técnico em Desenvolvimento de Sistemas. <br>
-  Estou buscando aprimorar minhas habilidades técnicas e criativas. Sou uma pessoa proativa, trabalho bem em equipe e gosto de encarar desafios que me fazem crescer profissionalmente. Além disso, estou 
-  começando a aprender inglês, expandindo meu vocabulário para estar cada vez mais preparada para os desafios globais da área de tecnologia.
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:24133D,50:6534A8,100:2F81A5&amp;height=220&amp;section=header&amp;text=Luciara%20Pereira&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Desenvolvimento%20web%20e%20mobile&amp;descSize=17&amp;descAlignY=55&amp;animation=fadeIn" alt="Luciara Pereira — Desenvolvimento web e mobile">
 </p>
 
-<p align="left">
-  
-  ## Minhas Skills e Ferramentas de Desenvolvimento
-
-![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
-![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
-  
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)
-![Trello](https://img.shields.io/badge/-Trello-333333?style=flat&logo=trello&logoColor=007ACC)
-![Figma](https://img.shields.io/badge/-Figma-333333?style=flat&logo=figma&logoColor=007ACC)
-![Adobe Illustrator](https://img.shields.io/badge/Adobe-Illustrator-orange?style=for-the-badge&logo=adobe-illustrator&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Adobe-Photoshop-blue?style=for-the-badge&logo=adobe-photoshop&logoColor=white)
-
-
+<p align="center">
+  <img width="440" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3000&amp;pause=1200&amp;color=AD64DB&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=48&amp;lines=PHP%2C+Laravel+e+PostgreSQL;Java%2C+Spring+Boot+e+APIs+REST;Flutter%2C+Dart+e+interfaces+web" alt="Animação de digitação com PHP, Laravel, PostgreSQL, Java, Spring Boot, APIs REST, Flutter e Dart">
 </p>
 
+## 👋 Sobre mim
+
+Sou estudante de **Sistemas para Internet na FATEC Rubens Lara** e técnica em **Desenvolvimento de Sistemas pela ETEC Doutora Ruth Cardoso**.
+
+Gosto de entender como uma funcionalidade vai da tela até o banco de dados. Nos meus estudos e trabalhos da faculdade, já pratiquei **APIs REST**, **CRUD**, **modelagem de bancos relacionais** e **interfaces responsivas**.
+
+## 🛠️ Tecnologias que já usei
+
+**Back-end e banco de dados**
+
+<img height="48" src="https://skillicons.dev/icons?i=php,java,spring,postgres&amp;theme=dark" alt="PHP, Java, Spring e PostgreSQL">
+
+PHP com PDO · Java com Spring Boot e Spring Data JPA · PostgreSQL e SQL
+
+**Front-end e mobile**
+
+<img height="48" src="https://skillicons.dev/icons?i=html,css,js,flutter,dart&amp;theme=dark" alt="HTML, CSS, JavaScript, Flutter e Dart">
+
+HTML, CSS e JavaScript para web · Flutter e Dart para aplicativos
+
+**Ferramentas**
+
+<img height="48" src="https://skillicons.dev/icons?i=git,github,maven&amp;theme=dark" alt="Git, GitHub e Maven">
+
+Git e GitHub para versionamento · Maven para Java · Composer para PHP
 
 
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:24133D,50:6534A8,100:2F81A5&amp;height=100&amp;section=footer" alt="">
+</p>
