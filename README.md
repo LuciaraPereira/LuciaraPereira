@@ -22,9 +22,9 @@ HTML, CSS e JavaScript para web · React.js em nível inicial · Flutter para ap
 
 **Back-end e banco de dados**
 
-<img height="48" src="https://skillicons.dev/icons?i=php,java,spring,postgres&amp;theme=dark" alt="PHP, Java, Spring e PostgreSQL">
+<img height="48" src="https://skillicons.dev/icons?i=php,java,spring,postgres,mysql&amp;theme=dark" alt="PHP, Java, Spring, PostgreSQL e MySQL">
 
-PHP com PDO · Java com Spring Boot e Spring Data JPA · PostgreSQL e SQL
+PHP com PDO · Java com Spring Boot e Spring Data JPA · SQL com PostgreSQL e MySQL
 
 **Design e desenvolvimento**
 
