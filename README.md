@@ -47,6 +47,7 @@ Uso ferramentas de IA para estudar conceitos, revisar código e investigar erros
   </a>
 </p>
 
-<p align="center">
+## Vamos nos conectar!
+<p align="left">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:164CFA,50:7040FF,100:9726E8&amp;height=100&amp;section=footer" alt="">
 </p>
